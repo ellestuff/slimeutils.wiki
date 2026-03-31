@@ -1,5 +1,5 @@
 # What are Microgames?
-Microgames are short, quick minigames, as found in games such as [WarioWare](https://en.wikipedia.org/wiki/WarioWare) and [MINDWAVE](https://en.wikipedia.org/wiki/Mindwave_(video_game)), which can now be created and played in Balatro.
+[Microgames](https://en.wikipedia.org/wiki/Wario_(series)#Microgames) are short, quick minigames, as found in games such as [WarioWare](https://en.wikipedia.org/wiki/WarioWare) and [MINDWAVE](https://en.wikipedia.org/wiki/Mindwave_(video_game)), which can now be created and played in Balatro.
 
 _Note: It is recommended that you are familiar with the [LOVE](https://www.love2d.org/wiki/) framework when developing microgames._
 ***
