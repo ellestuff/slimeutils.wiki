@@ -14,7 +14,7 @@ context.card -- The card that was dragged.
 ***
 **context.slime_upgrade**
 
-This context is used for getting when a card is [upgraded](https://github.com/ellestuff/slimeutils/wiki/Card-Upgrades).
+This context is used for triggering effects when a card is [upgraded](https://github.com/ellestuff/slimeutils/wiki/Card-Upgrades).
 ```lua
 if context.slime_upgrade then
 ```
